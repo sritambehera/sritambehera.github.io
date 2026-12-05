@@ -31,7 +31,7 @@ export const PORTFOLIO = {
   handle: "sritambehera",
   domain: "sritambehera.com",
   role: "Software Engineer",
-  headline: "Systems, AI inference routing & native developer tools.",
+  headline: "Backend systems, distributed services & developer tools.",
   location: "India",
   status: "online — open to impactful engineering work",
   email: "sritambehera110@gmail.com",
@@ -57,13 +57,13 @@ export const PORTFOLIO = {
   ] as SocialLink[],
 
   about: [
-    "I'm a software engineer based in India focused on building fast, reliable systems — spanning LLM inference routing in Go, backend microservices in Java & Spring Boot, and native macOS utilities in Swift.",
+    "I'm a software engineer based in India focused on building fast, reliable software — spanning backend services in Go and Java/Spring Boot, distributed systems, and native macOS utilities in Swift.",
     "I enjoy working close to the metal where latency, ergonomics, and architecture matter: turning complex networking, routing, or platform problems into clean, minimal software.",
   ],
 
   focusAreas: [
     {
-      label: "AI Inference & Systems",
+      label: "Systems & Networking",
       detail: "Request routing, reverse proxies, low-latency Go services",
     },
     {

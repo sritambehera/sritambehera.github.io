@@ -26,9 +26,8 @@ export function ContactBlock() {
 
       <div className="p-5 sm:p-6 space-y-5">
         <p className="text-[#8b949e] text-sm sm:text-base leading-relaxed max-w-2xl">
-          Interested in collaborating on systems engineering, AI inference
-          infrastructure, or developer tools? Drop an email or reach out on
-          GitHub.
+          Interested in collaborating on backend systems, software engineering,
+          or developer tools? Drop an email or reach out on GitHub.
         </p>
 
         {/* Copyable terminal command row */}

@@ -75,7 +75,7 @@ function buildCommandOutput(raw: string): TerminalLine[] | "CLEAR" {
     return [
       { text: `  ╭──────────────────────╮   ${PORTFOLIO.handle}@${PORTFOLIO.domain}`, tone: "green" },
       { text: `  │  >_  SRITAM BEHERA   │   ─────────────────────────────`, tone: "green" },
-      { text: `  │  systems // ai // os │   Role:     ${PORTFOLIO.role}` },
+      { text: `  │  backend // systems  │   Role:     ${PORTFOLIO.role}` },
       { text: `  ╰──────────────────────╯   Host:     GitHub Pages + Cloudflare DNS` },
       { text: `                             Langs:    ${PORTFOLIO.stack.languages.join(", ")}` },
       { text: `                             Location: ${PORTFOLIO.location}` },
